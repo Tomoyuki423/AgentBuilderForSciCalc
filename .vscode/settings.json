@@ -1,0 +1,12 @@
+{
+  "chat.customAgentInSubagent.enabled": true,
+  "chat.promptFilesRecommendations": {
+    "scicomp.new-agent": true,
+    "scicomp.plan": true,
+    "scicomp.implement": true,
+    "scicomp.vnv": true,
+    "scicomp.run": true,
+    "scicomp.profile": true,
+    "scicomp.review": true
+  }
+}
